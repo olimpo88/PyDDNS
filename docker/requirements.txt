@@ -6,6 +6,6 @@ python-dateutil==4.0.0
 Pillow==13.0.0
 requests==2.34.1
 dnspython==2.9.2
-gunicorn==26.0.0
+gunicorn==27.0.1
 django-otp==1.7.5
 qrcode==8.2
